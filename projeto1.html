@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <title>Dashbord</title>
+</head>
+<body class="flex justify-center items-center flex-col p-3 gap-5 bg-slate-50">
+    <header class="p-3 gap-2 flex flex-col ">
+       <h1 class="text-3xl font-bold text-gray-800">Bem vindo ao seu <strong class="text-blue-500">painel</strong>!</h1>
+       <p class="text-base text-gray-500">aqui você ira adicionar as <strong>tarefas</strong> do dia a dia e checar o seu <strong >status</strong></p>
+    </header>
+    <main class="bg-white w-full max-w-2xl">
+    <form class="bg-slate-300 p-3 rounded gap-5 flex justify-between">
+        <input type="text" name="" id="taskInput" placeholder="digite sua tarefa..." class="p-4 text-xl font-semibold rounded border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-400" >
+        <input type="button" value="Adicionar" id="addTask" class="bg-blue-400 rounded p-4 text-white font-semibold cursor-pointer hover:bg-blue-500 transition-colors">
+    </form>
+    <section id="tabela" class="flex gap-3 bg-slate-100 p-2 rounded shadow-2xl text-white font-semibold flex-col items-center ">
+            <div>
+                <h2 class="text-black">Suas tasks:</h2>
+            </div>
+            <ul id="taskTable" class="flex flex-col gap-5"> 
+            </ul>
+        </section>
+    </main>
+  <section id="taskDone" class="mt-4 bg-gray-200 p-5 flex flex-col rounded shadow-md max-h-2xl">
+        <h3>Suas ultimas  <strong> conquistas</strong>:</h3>
+                <div class="flex justify-between gap-2 p-2">
+            <h4 class="font-semibold">Tarefas Feitas</h4>
+            <span id="doneCount" class="text-green-500 font-bold">
+                0
+            </span>
+        </div>
+        <ul class="flex flex-col gap-3 p-3" id="doneTable">
+
+        </ul>
+
+    </section>
+    <script src="main.js"></script>
+</body>
+</html>
